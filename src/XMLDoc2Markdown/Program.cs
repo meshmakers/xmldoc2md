@@ -71,6 +71,12 @@ internal class Program
         {
             string src = srcArg.Value;
             string @out = outArg.Value;
+            if (!File.Exists(src))
+            {
+                Logger.Error($"Assembly not found: {src}");
+                return 1;
+            }
+
             string indexPageName = indexPageNameOption.Value() ?? "index";
             TypeDocumentationOptions options = new()
             {

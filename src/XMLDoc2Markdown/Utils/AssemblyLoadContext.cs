@@ -32,6 +32,11 @@ internal class AssemblyLoadContext : System.Runtime.Loader.AssemblyLoadContext
 
             foreach (string searchPath in possiblePaths)
             {
+                if (searchPath == null)
+                {
+                    continue;
+                }
+
                 string filePath = Path.Combine(searchPath, name.Name + ".dll");
                 Console.WriteLine($"Attempting to load: {filePath}");
 
