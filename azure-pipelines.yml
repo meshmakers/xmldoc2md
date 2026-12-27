@@ -35,6 +35,9 @@ steps:
   - task: gitversion/execute@0
     displayName: Determine Version      
 
+  - script: dotnet test ./XMLDoc2Markdown.sln -c $(buildConfiguration)
+    displayName: 'dotnet test'
+
   - script: dotnet pack ./src/XMLDoc2Markdown/XMLDoc2Markdown.csproj -c $(buildConfiguration) -o $(Build.ArtifactStagingDirectory)/out -p:Version=$(GitVersion.SemVer)
     displayName: 'dotnet pack'
 
