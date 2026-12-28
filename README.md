@@ -1,14 +1,15 @@
 # XMLDoc2Markdown
 
 Tool to generate markdown from C# XML documentation. This is the Meshmakers fork of
-[XMLDoc2Markdown](https://github.com/charlesdevandiere/xmldoc2md), targeting .NET 10 and shipped as
+[XMLDoc2Markdown](https://github.com/charlesdevandiere/xmldoc2md), targeting .NET 11 and shipped as
 the `Meshmakers.XMLDoc2Markdown` NuGet package with the `mmxmldoc2md` command.
 
 ## Documenting assemblies of newer .NET versions
 
-The tool is built for .NET 10 and rolls forward to the newest installed runtime
-(`RollForward=LatestMajor`), so it documents assemblies built for .NET 10 and for newer versions such
-as .NET 11 as long as a runtime at least as new as the target assembly is installed. Framework
+The tool is built for .NET 11 and rolls forward to the newest installed runtime
+(`RollForward=LatestMajor`), so it documents assemblies built for .NET 11 and for newer versions
+as long as a runtime at least as new as the target assembly is installed. The .NET 11 runtime is the
+minimum to run the tool; assemblies built for .NET 10 or older still load into it. Framework
 assemblies the target references are always taken from the runtime the tool runs on (never from
 another installed runtime), and a missing input assembly is reported as `Assembly not found`.
 
