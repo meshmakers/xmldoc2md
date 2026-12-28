@@ -2,8 +2,8 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
-    <!-- Run on the newest installed runtime so that assemblies built for a newer .NET (for example net11.0) can be loaded. -->
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- Run on the newest installed runtime so that assemblies built for a newer .NET (for example net12.0 once its runtime is installed) can be loaded. -->
     <RollForward>LatestMajor</RollForward>
     <LangVersion>latest</LangVersion>
     <Version>0.0.0</Version>
@@ -50,8 +50,7 @@
     <PackageReference Include="MarkdownBuilder" Version="0.2.0" />
     <PackageReference Include="Microsoft.Extensions.CommandLineUtils" Version="1.1.1" />
     <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
-    <PackageReference Include="System.Text.Json" Version="10.0.0" />
-    <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
